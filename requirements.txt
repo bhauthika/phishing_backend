@@ -6,3 +6,4 @@ python-whois
 requests
 beautifulsoup4
 scikit-learn
+pandas
